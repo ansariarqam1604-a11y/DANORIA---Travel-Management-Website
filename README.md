@@ -17,13 +17,21 @@ The project demonstrates modern web development practices using HTML, CSS, JavaS
 **○ Features**
 
  🌎 Interactive 3D Globe
+ 
  ✈️ Animated Flight Routes
+ 
  🗺️ Country Exploration
+ 
  🏨 Hotel Recommendations
+ 
  👨‍💼 Tour Guide Information
+ 
  📍 Destination Details
+ 
  📱 Fully Responsive Design
+ 
  ⚡ Smooth GSAP Animations
+ 
  🎨 Modern and Minimal User Interface
 
 
@@ -63,17 +71,14 @@ Danoria
 ├── README.md
 ├── LICENSE
 └── .gitignore
-```
-
----
 
  Screenshots
 
- Home Page
+Home Page
 
 <img width="1919" height="971" alt="image" src="https://github.com/user-attachments/assets/cd702944-4675-4bed-a8ef-1a2aa5626859" />
 
- Interactive Globe
+Interactive Globe
 
 <img width="1173" height="684" alt="image" src="https://github.com/user-attachments/assets/13d38699-5c1e-40e7-9d77-d216d9459744" />
 
@@ -83,11 +88,7 @@ Destination Page
 
 Getting Started
 
-```
-
 Open the project folder and launch `index.html` in your browser, or run it using **VS Code Live Server**.
-
----
 
 **○ Future Enhancements**
 
@@ -100,8 +101,6 @@ Open the project folder and launch `index.html` in your browser, or run it using
 - Admin Dashboard
 - Dark Mode
 - Multi-language Support
-
-
 
 **○ Contributors**
 
