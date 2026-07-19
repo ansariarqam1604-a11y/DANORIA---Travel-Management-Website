@@ -1,4 +1,4 @@
-**DANORIA---Travel-Management-Website**
+<img width="1919" height="971" alt="image" src="https://github.com/user-attachments/assets/73f4e21d-78eb-4d4a-b63c-2ad631e22bf5" />**DANORIA---Travel-Management-Website**
 A modern travel management website featuring an interactive 3D globe, animated flight routes, destination discovery, hotel recommendations, and tour planning.
 🌍 Danoria – Interactive Travel Management Platform
 
@@ -67,35 +67,29 @@ Danoria
 
 ---
 
-## Screenshots
+ Screenshots
 
-### Home Page
+ Home Page
 
-*(Screenshot coming soon)*
+<img width="1919" height="971" alt="image" src="https://github.com/user-attachments/assets/cd702944-4675-4bed-a8ef-1a2aa5626859" />
 
-### Interactive Globe
+ Interactive Globe
 
-*(Screenshot coming soon)*
+<img width="1173" height="684" alt="image" src="https://github.com/user-attachments/assets/13d38699-5c1e-40e7-9d77-d216d9459744" />
 
-### Destination Page
+Destination Page
 
-*(Screenshot coming soon)*
+<img width="1900" height="846" alt="image" src="https://github.com/user-attachments/assets/b2644f45-6279-47e6-a8bf-99506f288c68" />
 
----
+Getting Started
 
-## Getting Started
-
-Clone the repository
-
-```bash
-git clone <repository-url>
 ```
 
 Open the project folder and launch `index.html` in your browser, or run it using **VS Code Live Server**.
 
 ---
 
-## Future Enhancements
+**○ Future Enhancements**
 
 - AI Trip Planner
 - Flight Booking Integration
@@ -122,8 +116,3 @@ Open the project folder and launch `index.html` in your browser, or run it using
 - M. Zain
 
 
-**○ License**
-
-This project is licensed under the MIT License.
-
----
